@@ -4,16 +4,148 @@
 
 let SAMevents = [
   {
-    "Title": "Advanced Actuarial Industry Workshop",
+    "Title": "Mentorship Holiday Event",
     "Description": "",
-    "Location": "EH 4096",
-    "Date": "November 18",
+    "Location": "NUB 1552",
+    "Date": "December 1",
+    "StartTimeStr": "7:00",
+    "EndTimeStr": "8:30",
+    "AmPm": "PM",
+    "DayofWeek": "Tuesday",
+    "StartTime": "2026-12-01T19:00",
+    "EndTime": "2026-12-01T20:30"
+  },
+  {
+    "Title": "DEI Event with Ezra Penland",
+    "Description": "",
+    "Location": "",
+    "Date": "December 2",
     "StartTimeStr": "6:00",
     "EndTimeStr": "7:00",
     "AmPm": "PM",
     "DayofWeek": "Wednesday",
-    "StartTime": "2026-11-18T18:00",
-    "EndTime": "2026-11-18T19:00"
+    "StartTime": "2026-12-02T18:00",
+    "EndTime": "2026-12-02T19:00"
+  },
+  {
+    "Title": "Winter Mass Meeting",
+    "Description": "",
+    "Location": "",
+    "Date": "January 19",
+    "StartTimeStr": "7:00",
+    "EndTimeStr": "8:00",
+    "AmPm": "PM",
+    "DayofWeek": "Tuesday",
+    "StartTime": "2027-01-19T19:00",
+    "EndTime": "2027-01-19T20:00"
+  },
+  {
+    "Title": "Winter Welcome",
+    "Description": "",
+    "Location": "",
+    "Date": "January 20",
+    "StartTimeStr": "6:00",
+    "EndTimeStr": "8:00",
+    "AmPm": "PM",
+    "DayofWeek": "Wednesday",
+    "StartTime": "2027-01-20T18:00",
+    "EndTime": "2027-01-20T20:00"
+  },
+  {
+    "Title": "Mentorship Euchre Tournament",
+    "Description": "",
+    "Location": "",
+    "Date": "January 28",
+    "StartTimeStr": "7:00",
+    "EndTimeStr": "9:00",
+    "AmPm": "PM",
+    "DayofWeek": "Thursday",
+    "StartTime": "2027-01-28T19:00",
+    "EndTime": "2027-01-28T21:00"
+  },
+  {
+    "Title": "Mentorship Ice Skating",
+    "Description": "",
+    "Location": "",
+    "Date": "January 31",
+    "StartTimeStr": "1:30",
+    "EndTimeStr": "3:30",
+    "AmPm": "PM",
+    "DayofWeek": "Sunday",
+    "StartTime": "2027-01-31T13:30",
+    "EndTime": "2027-01-31T15:30"
+  },
+  {
+    "Title": "Excel Workshop",
+    "Description": "",
+    "Location": "",
+    "Date": "February 9",
+    "StartTimeStr": "6:00",
+    "EndTimeStr": "8:00",
+    "AmPm": "PM",
+    "DayofWeek": "Tuesday",
+    "StartTime": "2027-02-09T18:00",
+    "EndTime": "2027-02-09T20:00"
+  },
+  {
+    "Title": "Mentorship Event",
+    "Description": "",
+    "Location": "",
+    "Date": "February 17",
+    "StartTimeStr": "7:00",
+    "EndTimeStr": "8:30",
+    "AmPm": "PM",
+    "DayofWeek": "Wednesday",
+    "StartTime": "2027-02-17T19:00",
+    "EndTime": "2027-02-17T20:30"
+  },
+  {
+    "Title": "Board Elections Workshop",
+    "Description": "",
+    "Location": "",
+    "Date": "March 24",
+    "StartTimeStr": "6:00",
+    "EndTimeStr": "7:00",
+    "AmPm": "PM",
+    "DayofWeek": "Wednesday",
+    "StartTime": "2027-03-24T18:00",
+    "EndTime": "2027-03-24T19:00"
+  },
+  {
+    "Title": "Board Elections",
+    "Description": "",
+    "Location": "",
+    "Date": "April 7",
+    "StartTimeStr": "6:00",
+    "EndTimeStr": "8:00",
+    "AmPm": "PM",
+    "DayofWeek": "Wednesday",
+    "StartTime": "2027-04-07T18:00",
+    "EndTime": "2027-04-07T20:00"
+  },
+  {
+    "Title": "Mentorship Field Day",
+    "Description": "",
+    "Location": "",
+    "Date": "April 10",
+    "StartTimeStr": "11:00",
+    "EndTimeStr": "2:00",
+    "AmPm": "PM",
+    "DayofWeek": "Saturday",
+    "StartTime": "2027-04-10T11:00",
+    "EndTime": "2027-04-10T14:00"
+  },
+  {
+    "Title": "Senior Send-Off Party",
+    "Description": "",
+    "Location": "",
+    "Date": "April 17",
+    "StartTimeStr": "8:00",
+    "EndTimeStr": "12:00",
+    "AmPm": "AM",
+    "DayofWeek": "Saturday",
+    "StartTime": "2027-04-17T20:00",
+    "EndTime": "2027-04-18T00:00"
   }
 ];
 

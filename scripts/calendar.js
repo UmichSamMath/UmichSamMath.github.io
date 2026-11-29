@@ -4,7 +4,7 @@
 
 let SAMevents = [
   {
-    "Title": "Mentorship Holiday Event",
+    "Title": "Mentorship Cookie Decorating Event",
     "Description": "",
     "Location": "NUB 1552",
     "Date": "December 1",
@@ -17,7 +17,7 @@ let SAMevents = [
   },
   {
     "Title": "DEI Event with Ezra Penland",
-    "Description": "",
+    "Description": "This is a new event this year! Recruiters from Ezra Penland Actuarial Recruitment will share their insights on the role of DEI and inclusion initiatives in the actuarial industry. They will also be open to a Q&A at the end.",
     "Location": "",
     "Date": "December 2",
     "StartTimeStr": "6:00",

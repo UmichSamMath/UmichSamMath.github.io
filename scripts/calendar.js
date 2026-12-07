@@ -4,28 +4,16 @@
 
 let SAMevents = [
   {
-    "Title": "Mentorship Cookie Decorating Event",
-    "Description": "",
-    "Location": "NUB 1552",
-    "Date": "December 1",
-    "StartTimeStr": "7:00",
-    "EndTimeStr": "8:30",
-    "AmPm": "PM",
-    "DayofWeek": "Tuesday",
-    "StartTime": "2026-12-01T19:00",
-    "EndTime": "2026-12-01T20:30"
-  },
-  {
-    "Title": "DEI Event with Ezra Penland",
-    "Description": "This is a new event this year! Recruiters from Ezra Penland Actuarial Recruitment will share their insights on the role of DEI and inclusion initiatives in the actuarial industry. They will also be open to a Q&A at the end.",
+    "Title": "Winter Recruitment Workshop",
+    "Description": "<a href=\"https://us.list-manage.com/yyHB_ueEvoh?e=63c96118a3&c2id=f36db868bb9ec1f3997f0fa5e3d17169\" target=\"_blank\"><u>RVSP HERE</u></a>",
     "Location": "",
-    "Date": "December 2",
-    "StartTimeStr": "6:00",
-    "EndTimeStr": "7:00",
+    "Date": "December 7",
+    "StartTimeStr": "6:30",
+    "EndTimeStr": "7:30",
     "AmPm": "PM",
-    "DayofWeek": "Wednesday",
-    "StartTime": "2026-12-02T18:00",
-    "EndTime": "2026-12-02T19:00"
+    "DayofWeek": "Monday",
+    "StartTime": "2026-12-07T18:30",
+    "EndTime": "2026-12-07T19:30"
   },
   {
     "Title": "Winter Mass Meeting",
@@ -98,6 +86,18 @@ let SAMevents = [
     "DayofWeek": "Wednesday",
     "StartTime": "2027-02-17T19:00",
     "EndTime": "2027-02-17T20:30"
+  },
+  {
+    "Title": "CAS Summer Program Workshop",
+    "Description": "",
+    "Location": "",
+    "Date": "March 18",
+    "StartTimeStr": "6:00",
+    "EndTimeStr": "7:00",
+    "AmPm": "PM",
+    "DayofWeek": "Thursday",
+    "StartTime": "2027-03-18T18:00",
+    "EndTime": "2027-03-18T19:00"
   },
   {
     "Title": "Board Elections Workshop",

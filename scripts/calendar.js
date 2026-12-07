@@ -6,7 +6,7 @@ let SAMevents = [
   {
     "Title": "Winter Recruitment Workshop",
     "Description": "<a href=\"https://us.list-manage.com/yyHB_ueEvoh?e=63c96118a3&c2id=f36db868bb9ec1f3997f0fa5e3d17169\" target=\"_blank\"><u>RVSP HERE</u></a>",
-    "Location": "",
+    "Location": "EH 4096",
     "Date": "December 7",
     "StartTimeStr": "6:30",
     "EndTimeStr": "7:30",
